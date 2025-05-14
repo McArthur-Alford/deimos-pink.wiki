@@ -1,4 +1,8 @@
 # Hardware Architecture
+## Sensor Integration
+The following sensors are utilized as part of this project:
+- Air Quality/CO2 S
+
 ## Block Diagram
 ```mermaid
 flowchart TB
@@ -62,5 +66,3 @@ flowchart LR
       Transmit --> Loop2
     end
 ```
-
-## Sensors/HW Requirements
