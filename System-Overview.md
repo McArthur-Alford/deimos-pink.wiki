@@ -15,6 +15,8 @@ Each sensor is required to have a `poll_sensorname()` function which polls the s
 
 Sensor polling is configured by storing function pointers to polling methods in an array. A task is initialized to poll each of these functions, passing the data along to the transmitter task which transmits the tagged union via bluetooth.
 
+This approach allows for code which is easily configurable, well organized, and easily deployable to multiple sensor devices without rewriting code (which is likely to be necessary).
+
 ## Block Diagram
 ```mermaid
 flowchart TB
