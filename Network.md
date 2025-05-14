@@ -1,0 +1,1 @@
+What is the network topology/iot protocols used? what protocols and how? What sort of data rate. Message protocol diagram.
