@@ -37,4 +37,30 @@ flowchart TB
 ```
 
 ## Flowchart
+### Sensor Node Flowchart
+```mermaid
+flowchart LR
+    subgraph Aggregator_Task["Aggregator Task"]
+      direction TB
+      Start1(("Start"))
+      Loop1{"while true"}
+      Start1 --> Loop1
+      Loop1 --> PollSensors["Poll sensors (Temp, Hum, Light, CO₂, Motion, BT)"]
+      PollSensors --> HasUpdate{"Update available?"}
+      HasUpdate -- yes --> Enqueue[[Push update to queue]]
+      Enqueue --> Loop1
+      HasUpdate -- no --> Loop1
+    end
+
+    subgraph Transmitter_Task["Transmitter Task"]
+      direction TB
+      Start2(("Start"))
+      Loop2{"while true"}
+      Start2 --> Loop2
+      Loop2 --> Dequeue[[Wait for and pop queue item]]
+      Dequeue --> Transmit["BT transmit item"]
+      Transmit --> Loop2
+    end
+```
+
 ## Sensors/HW Requirements
