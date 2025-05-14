@@ -25,5 +25,5 @@ The system consists of multiple embedded sensor nodes communicating over Bluetoo
 	- KPI: Data is updated in real-time (<3s delay) and graphs display at least 15 minutes of historical data.
 
 # DIKW Pyramid
-![dikw pyramid](https://github.com/user-attachments/assets/17022461-af07-4a2a-90e6-9efafc35a535)
+![dikw pyramid](https://github.com/user-attachments/assets/822b0995-ef4b-40f4-aef6-d9ca990a8bb8)
 
