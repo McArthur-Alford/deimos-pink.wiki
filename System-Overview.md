@@ -1,7 +1,19 @@
 # Hardware Architecture
 ## Sensor Integration
-The following sensors are utilized as part of this project:
-- Air Quality/CO2 S
+The following sensors may utilized as part of this project (still being narrowed down to 5):
+- temperature
+- mmwave
+- humidity
+- audio
+- light
+- CO₂/gas
+- motion
+
+As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
+These structs are wrapped in a tagged union to combine them into a single type.
+Each sensor is required to have a `poll_sensorname()` function which polls the sensor in a non-blocking way and returns an instance of this tagged union.
+
+Sensor polling is configured by storing function pointers to polling methods in an array. A task is initialized to poll each of these functions, passing the data along to the transmitter task which transmits the tagged union via bluetooth.
 
 ## Block Diagram
 ```mermaid
