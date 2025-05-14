@@ -1,5 +1,7 @@
-# Long Title: Smart Room Monitoring and Occupancy Estimation System with Data Fusion
-# Short Title (Rainbow Code): Deimos-Pink
+Long Title: **Smart Room Monitoring and Occupancy Estimation System with Data Fusion**
+
+Short Title (Rainbow Code): **Deimos-Pink**
+
 # Description:
 Deimos-Pink is a smart environmental monitoring and occupancy estimation system designed for shared indoor spaces such as classrooms, labs, or study rooms. The system integrates multiple sensors (temperature, humidity, light, gas/CO₂, motion) and passive device detection (via Bluetooth scanning) to estimate room occupancy and environmental comfort. By fusing data from these multiple sources, the system aims to produce a more accurate understanding of room conditions and usage patterns. The system provides real-time alerts using a buzzer when certain thresholds (e.g., high CO₂ levels or overcrowding) are met. A central web dashboard displays live and historical data, including estimated people count, environmental metrics, and alert logs, to assist users or facilities staff in maintaining a healthy and productive room environment.
 The system consists of multiple embedded sensor nodes communicating over Bluetooth to a central base node, which aggregates and processes the data before forwarding it to the web dashboard via Wi-Fi.
