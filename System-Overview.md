@@ -1,7 +1,7 @@
 # Hardware Architecture
 ## Block Diagram
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph Sensor_Node["Sensor Node"]
     direction TB
     Temp[Temperature<br/>Sensor]
