@@ -1,13 +1,13 @@
 # Hardware Architecture
 ## Sensor Integration
 The following sensors may utilized as part of this project (still being narrowed down to 5):
-- temperature
-- mmwave
-- humidity
-- audio
-- light
-- CO₂/gas
-- motion
+- temperature - Comfort measure (
+- mmwave - Comfort measure (room occupancy)
+- humidity - Comfort measure
+- audio - Comfort measure (noisy)
+- light - Comfort measure (brightness)
+- CO₂/gas - Comfort measure (air quality)
+- motion - Comfort measure (room activity/occupancy)
 
 As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
 These structs are wrapped in a tagged union to combine them into a single type.
