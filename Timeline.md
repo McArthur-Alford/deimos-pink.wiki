@@ -1,7 +1,7 @@
 ```mermaid
 gantt
     dateFormat  YYYY-MM-DD
-    title       Deimos-Pink Project Schedule
+    title       Deimos-Pink Gantt Chart
 
     section Milestone
     Milestone :ms1, 2025-05-14, 2d
