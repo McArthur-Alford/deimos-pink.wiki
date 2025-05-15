@@ -8,6 +8,7 @@ The following sensors may utilized as part of this project (still being narrowed
 - light - Comfort measure (brightness)
 - CO₂/gas - Comfort measure (air quality)
 - motion - Comfort measure (room activity/occupancy)
+- magnetometer - magneticness of the room
 - luck - Comfort measure (how lucky is this room)
 
 As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
@@ -19,10 +20,10 @@ Sensor polling is configured by storing function pointers to polling methods in 
 This approach allows for code which is easily configurable, well organized, and easily deployable to multiple sensor devices without rewriting code (which is likely to be necessary).
 
 ### Hardware
-- Thingy52 - temperature, humidity, CO₂/gas
+- Thingy52 - temperature, humidity, CO₂/gas (luck also)
 - nrf52840dk (with mmwave) - bluetooth scanning, mmwave (room occupancy estimation)
 - nrf52840dk - base node (communication with PC)
-- Disco L475 IOT01 - microphone (audio levels)
+- Disco L475 IOT01 - microphone (audio levels), magnetometer
 
 ## Block Diagram
 ```mermaid
