@@ -9,6 +9,9 @@ The following sensors may utilized as part of this project (still being narrowed
 - CO₂/gas - Comfort measure (air quality)
 - motion - Comfort measure (room activity/occupancy)
 
+Thingy52 - temperature, humidity, CO₂/gas,
+
+
 As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
 These structs are wrapped in a tagged union to combine them into a single type.
 Each sensor is required to have a `poll_sensorname()` function which polls the sensor in a non-blocking way and returns an instance of this tagged union.
