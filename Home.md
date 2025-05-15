@@ -3,7 +3,7 @@ Long Title: **Smart Room Monitoring and Occupancy Estimation System with Data Fu
 Short Title (Rainbow Code): **Deimos-Pink**
 
 # Team Members
-- McArthur Alford
+- McArthur Alford (46967307)
 - Emma Thomas (46968322)
 - Thomas Paull
 
