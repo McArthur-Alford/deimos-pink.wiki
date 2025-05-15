@@ -9,9 +9,6 @@ The following sensors may utilized as part of this project (still being narrowed
 - CO₂/gas - Comfort measure (air quality)
 - motion - Comfort measure (room activity/occupancy)
 
-Thingy52 - temperature, humidity, CO₂/gas,
-
-
 As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
 These structs are wrapped in a tagged union to combine them into a single type.
 Each sensor is required to have a `poll_sensorname()` function which polls the sensor in a non-blocking way and returns an instance of this tagged union.
@@ -19,6 +16,9 @@ Each sensor is required to have a `poll_sensorname()` function which polls the s
 Sensor polling is configured by storing function pointers to polling methods in an array. A task is initialized to poll each of these functions, passing the data along to the transmitter task which transmits the tagged union via bluetooth.
 
 This approach allows for code which is easily configurable, well organized, and easily deployable to multiple sensor devices without rewriting code (which is likely to be necessary).
+
+#### Hardware
+Thingy52 - temperature, humidity, CO₂/gas,
 
 ## Block Diagram
 ```mermaid
