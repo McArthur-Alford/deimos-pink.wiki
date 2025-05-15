@@ -32,3 +32,4 @@ The system consists of multiple embedded sensor nodes communicating over Bluetoo
 # DIKW Pyramid
 ![dikw pyramid](https://github.com/user-attachments/assets/822b0995-ef4b-40f4-aef6-d9ca990a8bb8)
 
+<img width="882" alt="Screenshot 2025-05-15 at 14 30 18" src="https://github.com/user-attachments/assets/5c626014-7e24-4bf9-84bf-ed2941b170b5" />
