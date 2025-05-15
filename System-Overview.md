@@ -8,6 +8,7 @@ The following sensors may utilized as part of this project (still being narrowed
 - light - Comfort measure (brightness)
 - CO₂/gas - Comfort measure (air quality)
 - motion - Comfort measure (room activity/occupancy)
+- luck - Comfort measure (how lucky is this room)
 
 As each sensors data output has its own memory layout, a struct representation is constructed for each sensor.
 These structs are wrapped in a tagged union to combine them into a single type.
