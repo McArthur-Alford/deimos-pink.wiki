@@ -8,3 +8,5 @@ Packet: {
     payload: 32 bytes
 }
 ```
+
+<img width="882" alt="Screenshot 2025-05-15 at 14 30 18" src="https://github.com/user-attachments/assets/5c626014-7e24-4bf9-84bf-ed2941b170b5" />
