@@ -22,6 +22,7 @@ This approach allows for code which is easily configurable, well organized, and 
 - Thingy52 - temperature, humidity, CO₂/gas
 - nrf52840dk (with mmwave) - bluetooth scanning, mmwave (room occupancy estimation)
 - nrf52840dk - base node (communication with PC)
+- Disco L475 IOT01 - microphone (audio levels)
 
 ## Block Diagram
 ```mermaid
