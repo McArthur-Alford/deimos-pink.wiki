@@ -17,7 +17,7 @@ Sensor polling is configured by storing function pointers to polling methods in 
 
 This approach allows for code which is easily configurable, well organized, and easily deployable to multiple sensor devices without rewriting code (which is likely to be necessary).
 
-#### Hardware
+### Hardware
 Thingy52 - temperature, humidity, CO₂/gas,
 
 ## Block Diagram
