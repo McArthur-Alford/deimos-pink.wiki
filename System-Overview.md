@@ -1,7 +1,7 @@
 # Hardware Architecture
 ## Sensor Integration
 The following sensors may utilized as part of this project (still being narrowed down to 5):
-- temperature - Comfort measure (
+- temperature - Comfort measure 
 - mmwave - Comfort measure (room occupancy)
 - humidity - Comfort measure
 - audio - Comfort measure (noisy)
