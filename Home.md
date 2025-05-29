@@ -10,7 +10,7 @@ Short Title (Rainbow Code): **Deimos-Pink**
     - Base node - receives sensor data and makes sense of it
     - Display/interactive node - alerts displayed, can dismiss buzzer alert
 - Thomas Paull (46969084)
-    - Disco board - audio levels, magnetic field levels
+    - Disco board - Movement Detector, Magnetic Field strength
     - Web Dashboard
 
 # Description:
